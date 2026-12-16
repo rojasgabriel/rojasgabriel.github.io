@@ -1,4 +1,5 @@
 ---
+seo_description: "Curriculum vitae of Gabriel Rojas-Bowe, neuroscience PhD candidate at UCLA."
 layout: page
 permalink: /cv/
 title: CV

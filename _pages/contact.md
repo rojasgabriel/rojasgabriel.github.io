@@ -1,4 +1,5 @@
 ---
+seo_description: "How to contact Gabriel Rojas-Bowe, neuroscience PhD candidate at UCLA."
 layout: page
 permalink: /contact/
 title: Contact

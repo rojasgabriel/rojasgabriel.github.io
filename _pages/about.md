@@ -1,4 +1,6 @@
 ---
+seo_title: "Gabriel Rojas-Bowe | Neuroscientist at UCLA"
+seo_description: "Gabriel Rojas-Bowe is a neuroscience PhD candidate in the Churchland Lab at UCLA studying movement, engagement, and coding in visual cortex."
 layout: about
 title: About
 permalink: /

@@ -1,4 +1,5 @@
 ---
+seo_description: "Personal websites of researchers Gabriel Rojas-Bowe knows, including members of the Churchland and Falkner labs."
 layout: page
 permalink: /friends/
 title: Friends

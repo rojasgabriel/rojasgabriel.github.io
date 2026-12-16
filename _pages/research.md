@@ -1,4 +1,6 @@
 ---
+seo_title: "Visual Neuroscience and Neural Encoding Research | Gabriel Rojas-Bowe"
+seo_description: "How movement and cognition shape visual processing, studied with electrophysiology, behavioral measurements, and neural encoding models."
 layout: page
 permalink: /research/
 title: Research
