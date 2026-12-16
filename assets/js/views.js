@@ -1,0 +1,1 @@
+if("https://rojasgabriel.com"===location.origin){const e=location.pathname.replace(/^\/|\/$/g,"")||"home";["home","research","publications","cv","friends","contact"].includes(e)&&fetch("https://views.rojasgabriel.com/"+e,{method:"POST",mode:"no-cors",credentials:"omit",referrerPolicy:"no-referrer",keepalive:!0}).catch(()=>{})}
